@@ -48,38 +48,34 @@
     "url": "https://github.com/sverweij/virtual-code-owners/issues"
   },
   "devDependencies": {
-    "@types/node": "26.6.2",
+    "@types/node": "26.6.12",
     "c8": "12.0.0",
-    "clean-pkg-json": "2.0.0",
-    "dependency-cruiser": "18.8.0-beta-1",
+    "clean-pkg-json": "2.1.0",
+    "dependency-cruiser": "18.9.1",
     "husky": "9.1.7",
-    "lint-staged": "17.5.1",
-    "oxlint": "1.85.0",
-    "prettier": "3.9.8",
-    "tsx": "4.23.15",
-    "typescript": "7.1.0-beta",
-    "upem": "11.0.1",
+    "lint-staged": "17.7.1",
+    "oxlint": "1.100.0",
+    "prettier": "3.10.3",
+    "tsx": "4.23.18",
+    "typescript": "^7.1.2",
+    "upem": "11.0.3",
     "watskeburt": "6.0.0"
   },
   "dependencies": {
     "yaml": "2.9.1"
   },
+  "overrides": {
+    "baseline-browser-mapping": "^2.11.46",
+    "c8": {
+      "glob": "^15.0.13",
+      "minimatch": "^11.0.33"
+    },
+    "upem": {
+      "glob": "^15.0.13"
+    }
+  },
   "engines": {
     "node": "^22||^24||>=26"
-  },
-  "upem": {
-    "policies": [
-      {
-        "package": "dependency-cruiser",
-        "policy": "pin",
-        "because": "staying on the 18.8 beta for a bit to verify veracity"
-      },
-      {
-        "package": "typescript",
-        "policy": "pin",
-        "because": "we want to go with the 7.1 beta for a bit"
-      }
-    ]
   },
   "allowScripts": {
     "esbuild": true,
