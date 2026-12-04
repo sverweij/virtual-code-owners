@@ -55,7 +55,7 @@
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
     "oxlint": "1.96.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "tsx": "4.23.15",
     "typescript": "7.1.0-beta",
     "upem": "11.0.3",
@@ -66,19 +66,11 @@
   },
   "overrides": {
     "baseline-browser-mapping": "^2.9.15",
-    "mocha": {
-      "diff": "^8.0.3",
-      "glob": "^14.0.6",
-      "minimatch": "^11.0.9",
-      "serialize-javascript": "^7.0.3"
-    },
     "c8": {
       "test-exclude": {
         "glob": "^14.0.6",
         "minimatch": "^11.0.9"
-      },
-      "glob": "^14.0.6",
-      "minimatch": "^11.0.9"
+      }
     }
   },
   "engines": {
