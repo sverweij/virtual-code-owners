@@ -20,7 +20,7 @@ updates:
           - patch
     commit-message:
       prefix: "build"
-      prefix-development: "build"
+      prefix-development: "chore"
       include: scope
 
   - package-ecosystem: "github-actions"
@@ -31,5 +31,4 @@ updates:
       all-github-actions:
         update-types: ["major", "minor", "patch"]
     commit-message:
-      prefix: "ci"
-      include: scope
+      prefix: "chore(gha)"
